@@ -1,0 +1,2 @@
+[deploy.commands]
+build = ".webslice/build-a8cd46751af9521e9c71bd7b1215ef1e.sh"
